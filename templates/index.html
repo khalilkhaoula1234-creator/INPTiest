@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style1.css') }}">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+    (function(){
+      emailjs.init( "D30ebIcCZDkQN4Yx0");
+   })();
+</script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+    
+    <div id="container">
+       <div id="T"><img src="{{ url_for('static', filename='images/image.png') }}" style="margin-left: 2%;"  >
+        <h1>Contact Us</h1></div> 
+    <section>
+        <div id="s1">
+            <h2>Notre coordonées</h2>
+    <div id="t">
+        <img src="{{ url_for('static', filename='images/telephone.png') }}" style="width: 20px;height: 20px;">
+        <p> +212 5 38 00 27 00</p>
+    </div>
+    <div id="e">
+        <img src="{{ url_for('static', filename='images/mail.png') }}" style="width: 20px;height: 20px;">
+        <p> accueil-residence@inpt.ac.ma</p>
+    </div>
+    <div id="l">
+        <img src="{{ url_for('static', filename='images/linkedin.png') }}" style="width: 20px;height: 20px;">
+        <p> INPT Officiel</p>
+    </div>
+    <div id="i">
+        <img src="{{ url_for('static', filename='images/instagram.png') }}" style="width: 20px;height: 20px;">
+        <p> Inpt connected</p>
+    </div></div>
+    <div id="s2">
+        <h2>Message direct</h2>
+        <div id="n"> <p>Name:</p><input id="name" type="text" ></div>
+        <div id="E"><p>Email:</p><input id="email" type="email"></div>
+        <div id="S"> <p>Sujet:</p><input id="sujet" type="text"></div>
+        <div id="M"> <p>Message:</p><input id="message" type="text"></div>
+        <div id="b"><button type="submit" onclick="sendmail()">Envoyer</button></div>
+    </div>
+    </section>
+    <div id="h">
+        <img src="{{ url_for('static', filename='images/instagram.png') }}" style="width: 20px;height: 20px;">
+        <h2>Localisation</h2>
+    </div>
+    <div id="s3">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.5000141396918!2d-6.866705!3d33.9796884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda76cc334a66611%3A0xee9ee437a0cfbaea!2z2KfZhNmF2LnZh9ivINin2YTZiNi32YbZiiDZhNmE2KjYsdmK2K8g2Ygg2KfZhNil2KrYtdin2YTYp9iqIEluc3RpdHV0IG5hdGlvbmFsIGRlcyBwb3N0ZXMgZXQgdMOpbMOpY29tbXVuaWNhdGlvbnM!5e0!3m2!1sar!2sma!4v1771763768676!5m2!1sar!2sma" width="600" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    </div>
+    
+    
+        
+   
+</body>
+</html>

@@ -1,0 +1,130 @@
+body{
+    background-color: #e0e7ff;
+}
+#container{
+    border: none;
+    border-radius: 15px;
+    width: 70%;
+    margin-left: 15%;
+    padding-bottom: 200px;
+    background-color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+}
+#T{
+    display: flex;
+    justify-items: center;
+}
+h1{
+    margin-left: 25%;
+}
+p{
+    padding-left: 5%;
+}
+#t{
+   display: flex; 
+   align-items: center;
+
+}
+#e{
+    display: flex; 
+    align-items: center;   
+}
+#l{
+    display: flex; 
+    align-items: center;
+}
+#i{
+    display: flex; 
+    align-items: center;
+}
+#n{
+    display: flex; 
+    align-items: center;
+}
+#E{
+    display: flex; 
+    align-items: center;
+}
+#M{
+    display: flex; 
+    align-items: center;
+}
+#S{
+    display: flex; 
+    align-items: center;
+}
+#s1{
+    border: none;
+    border-radius: 15px;
+    width: 250px;;
+    height: 300px;
+    color:#333;
+    padding-left: 3%;
+    padding-right: 5%;
+    margin-left: 12%;
+    margin-right: 10%;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+#s2{
+    border: none;
+    border-radius: 15px;
+    width:max-content;
+    padding-left: 3%;
+    padding-right: 5%;
+    margin-right: 12%;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+#s1:hover{
+    transform: scale(1.05);
+    background: #e0e7ff;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+#s2:hover{
+    transform: scale(1.05);
+    background: #e0e7ff;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+#b{
+    margin-left: 80%;
+    border: #e0e7ff;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    width: 65px;
+    height: 25px;
+     transform: scale(1.05);
+    background: #e0e7ff;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+#b:hover{
+    transform: scale(1.05);
+    background: #e0e7ff;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+#s3{
+    border: none;
+    border-radius: 15px;
+    width:max-content;
+    margin-left: 15%;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+#h{
+    margin-left: 40%;
+    display: flex;
+    align-items: center;
+    padding-right: 5%;
+}
+#s3:hover{
+    transform: scale(1.05);
+    background: #e0e7ff;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+section{
+    display: flex;
+    align-items: center;
+}
